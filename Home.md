@@ -11,6 +11,10 @@ New shortcuts to get a GUID
 
 + [NEW] Shortcuts in application jumplist
 
+![](https://github.com/hereafter/.GUID/blob/master/docs/images/jumplist.png)
+
 + [NEW] Tile shortcut on start screen
 
+![](https://github.com/hereafter/.GUID/blob/master/docs/images/pin.png)
 
+![](https://github.com/hereafter/.GUID/blob/master/docs/images/start.png)
