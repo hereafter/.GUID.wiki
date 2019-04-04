@@ -1,1 +1,3 @@
-.GUID
+
+![logo](https://store-images.s-microsoft.com/image/apps.8011.14475853915256114.37623fe0-b8db-4f42-b779-5442549d1a9f.342dc991-2f8c-4214-9cc5-b31d59ba9dcd?mode=scale&q=90&h=270&w=270&background=%234F0B22)
+# [.GUID for Windows 10](https://www.microsoft.com/en-us/p/guid/9nzhv15fgh53).GUID for Windows 10
