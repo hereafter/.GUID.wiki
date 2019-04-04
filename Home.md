@@ -7,6 +7,10 @@
 ### Version 1.2.8 
 _04/04/2019_
 
-More straight-ways to get a GUID 
+New shortcuts to get a GUID 
+
++ [NEW] Shortcuts in application jumplist
+
++ [NEW] Tile shortcut on start screen
 
 
